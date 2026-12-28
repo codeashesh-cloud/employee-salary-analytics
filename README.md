@@ -31,5 +31,3 @@ Files Included
 Analysis_notebook.ipynb
 
 
-Summary
-This project demonstrates SQL + Python analytics and is a great addition to your data engineering & data analysis portfolio.
